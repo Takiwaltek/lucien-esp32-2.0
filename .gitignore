@@ -5,6 +5,7 @@ sdkconfig
 sdkconfig.old
 .vscode/
 .devcontainer/
+.clangd
 *.bin
 *.elf
 *.map
