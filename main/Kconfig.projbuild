@@ -1,0 +1,19 @@
+config LUCIEN_COMPACT_DISPLAY_FONT
+    bool
+    default y
+    select LV_FONT_MONTSERRAT_12
+    select LV_FONT_MONTSERRAT_20
+
+menu "Lucien - connexion meteo"
+
+config LUCIEN_WIFI_SSID
+    string "Nom du reseau Wi-Fi"
+    default ""
+    help
+        Reseau utilise pour recuperer les donnees meteo et satellite.
+
+config LUCIEN_WIFI_PASSWORD
+    string "Mot de passe Wi-Fi"
+    default ""
+
+endmenu
